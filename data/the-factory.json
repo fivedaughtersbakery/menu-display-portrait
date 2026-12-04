@@ -1,7 +1,7 @@
 {
   "location_id": "ECE7YC9G73NXK",
   "location_name": "The Factory",
-  "generated_at": "2026-12-04T03:31:17.536Z",
+  "generated_at": "2026-12-04T04:31:31.609Z",
   "source": "FlavorSchedule+Square",
   "section_count": 8,
   "item_count": 33,
@@ -374,6 +374,5 @@
         }
       ]
     }
-  ],
-  "inventory_patched_at": "2026-12-04T04:19:31.790Z"
+  ]
 }
