@@ -33,9 +33,9 @@
   const URLS = {
     bev:       `../data/bev-${LOC}.json`,
     promos:    `../data/promos-${LOC}.json`,
-    bevOv:     `https://raw.githubusercontent.com/jwal7000/menu-display-beverages/main/public/overrides-${LOC}.json`,
+    bevOv:     `https://raw.githubusercontent.com/fivedaughtersbakery/menu-display-beverages/main/public/overrides-${LOC}.json`,
     addons:    "/menu-display-beverages/addons.json",
-    picks:     `https://raw.githubusercontent.com/jwal7000/menu-display-horizontal/main/public/staff-picks-${LOC}.json`,
+    picks:     `https://raw.githubusercontent.com/fivedaughtersbakery/menu-display-horizontal/main/public/staff-picks-${LOC}.json`,
   };
 
   const VIEWS = FdbPanelViews.create({ assets: { promos: "../promos/", logo: "../logo.png" } });
