@@ -25,7 +25,7 @@
   const LOC            = params.get("loc") || "the-factory";
   const MENU_JSON_PATH = `../data/${LOC}.json`;
   // Written by admin.html (staff "sold out" taps); same file the horizontal display reads.
-  const STAFF_OVERRIDES_URL = `https://raw.githubusercontent.com/jwal7000/menu-display-horizontal/main/public/pastry-overrides-${LOC}.json`;
+  const STAFF_OVERRIDES_URL = `https://raw.githubusercontent.com/fivedaughtersbakery/menu-display-horizontal/main/public/pastry-overrides-${LOC}.json`;
   const REFRESH_INTERVAL = 30 * 1000; // 30 seconds — picks up 2-min inventory patches quickly
 
   // ── Element refs ──────────────────────────────────────────────────────────
