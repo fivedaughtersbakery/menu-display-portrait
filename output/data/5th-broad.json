@@ -1,7 +1,7 @@
 {
   "location_id": "L862ACB6EPKVT",
   "location_name": "5th & Broadway",
-  "generated_at": "2026-12-06T20:51:50.061Z",
+  "generated_at": "2026-12-06T21:52:04.024Z",
   "source": "FlavorSchedule+Square",
   "section_count": 8,
   "item_count": 33,
@@ -374,6 +374,5 @@
         }
       ]
     }
-  ],
-  "inventory_patched_at": "2026-12-06T21:41:35.963Z"
+  ]
 }
