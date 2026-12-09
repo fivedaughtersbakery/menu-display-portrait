@@ -23,6 +23,7 @@
  */
 (function () {
   "use strict";
+  if (window.FDB_ROTATE_HOST) return;   // ?rotate= host page: the iframe runs the menu (rotate.js)
 
   const params  = new URLSearchParams(location.search);
   const LOC     = params.get("loc") || "the-factory";
