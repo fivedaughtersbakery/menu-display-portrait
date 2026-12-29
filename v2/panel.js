@@ -105,12 +105,10 @@
     }
   }
 
-  function render(view, content, available) {
+  function render(view, content) {
     panel.innerHTML = "";
-    const head  = el("div", "panel-head");
-    const pills = el("div", "panel-pills");
-    available.forEach(v => pills.append(el("span", "panel-pill" + (v === view ? " on" : ""), v.pill)));
-    head.append(el("div", "panel-title", view.title), pills);
+    const head = el("div", "panel-head");
+    head.append(el("div", "panel-title", view.title));
     const body = el("div", "panel-body");
     const box  = el("div", "panel-view view-" + view.id);
     box.append(content);
@@ -130,7 +128,7 @@
       const content = view.build(state);
       if (content) {
         viewIdx = (viewIdx + k) % order.length;
-        render(view, content, VIEWS.filter(v => v.has(state)));
+        render(view, content);
         return;
       }
     }
