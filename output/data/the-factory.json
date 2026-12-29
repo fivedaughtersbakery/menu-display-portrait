@@ -74,7 +74,7 @@
           "variation_id": "YWXRY2CDWPZXCVFWRCG3IKZE",
           "name": "Spiced Honey Cheesecake",
           "price": "$5.35",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/5da0daa225776ca453bcbf0f51460732e6b2309a/original.jpeg",
           "description": "Rolled in cinnamon sugar, crowned with a spiced cream cheese frosting and a generous drizzle of local honey"
@@ -347,7 +347,7 @@
           "variation_id": "PDJ2W2N6OZ4ZOOU2KXHC63LU",
           "name": "Cookie - Chocolate Chip",
           "price": "$3.50",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/beb5837fd2b7f3a2dcfc0b293aa13cb3c74930ff/original.jpeg",
           "description": "Oversized chocolate chip cookie studded with chocolate chips and sprinkled with sea salt, soft in the center"
@@ -375,5 +375,5 @@
       ]
     }
   ],
-  "inventory_patched_at": "2026-12-29T21:33:06.664Z"
+  "inventory_patched_at": "2026-12-29T21:57:00.723Z"
 }
