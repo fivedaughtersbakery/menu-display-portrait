@@ -237,7 +237,7 @@
           "variation_id": "KMRUOKM3E3FHFECYZMMNQ7AI",
           "name": "Yeast Raised - Orange Glaze",
           "price": "$3.00",
-          "sold_out": false,
+          "sold_out": true,
           "preorder_only": false,
           "photo_url": "https://items-images-production.s3.us-west-2.amazonaws.com/files/6623e991d6d542357403a1b05a0db21309e4a8d8/original.jpeg",
           "description": "(Made with vegan ingredients) our yeast-raised donut hand-dipped in an Orange glaze"
@@ -372,5 +372,6 @@
         }
       ]
     }
-  ]
+  ],
+  "inventory_patched_at": "2027-01-02T16:48:40.140Z"
 }
